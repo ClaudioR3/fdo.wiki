@@ -5,6 +5,7 @@ Sagitta is a project for my thesis in RomaTre university, built for Enea Casacci
 This page is for people just getting started on Sagitta. 
 
 This guide will give you the very basics to know:
+
 1. What you need to start;
 2. How to configure Sagitta at the first time;
 3. What are the early operation to know.
