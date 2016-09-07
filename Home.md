@@ -26,7 +26,7 @@ First you start, you must configure the informations to access into database or 
 
 At first, Sagitta knows the informations to access into MedCordex database then just insert user-name and password, if you are a Medcordex client, in this way:
 
-***_cd 'path of Sagitta'/Sagitta_***
+***_cd 'path of Sagitta'/Sagitta/src_***
 
 ***_python Sagitta.py config -user 'your user-name' -passwd 'your password'_***
 
