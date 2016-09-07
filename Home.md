@@ -1,6 +1,6 @@
 Hi and welcome to my first project on GitHub.
 
-Sagitta is a project for my thesis in RomaTre university, built for Enea Casaccia employers or clients of [MedCordex](https://www.medcordex.eu/).
+Sagitta is a project for my thesis in [RomaTre](http://www.uniroma3.it/) university, built for [Enea Casaccia](http://www.enea.it/it/centro-ricerche-casaccia/) employers or clients of [MedCordex](https://www.medcordex.eu/).
 
 This page is for people just getting started on Sagitta. 
 
