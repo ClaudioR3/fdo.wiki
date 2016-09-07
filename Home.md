@@ -1,4 +1,4 @@
-Hi,welcome to my first project on GitHub.
+Hi and welcome to my first project on GitHub.
 
 Sagitta is a project for my thesis in RomaTre university, built for Enea Casaccia employers or clients of [MedCordex](https://www.medcordex.eu/).
 
