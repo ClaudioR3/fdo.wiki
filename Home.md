@@ -28,8 +28,8 @@ At first, Sagitta knows the informations to access into MedCordex database then 
 
 ***_cd 'path of Sagitta'/Sagitta_***
 
-***_python Sagitta.py config -user <your user-name> -passwd <your password>_***
+***_python Sagitta.py config -user 'your user-name' -passwd 'your password'_***
 
 or if you aren't a MedCordex user, you have to configure host, database and table then complete with:
 
-***_python Sagitta.py config -host <your host> -db <your database name> -table <table of database>_***
+***_python Sagitta.py config -host 'your host' -db 'your database name' -table 'table of database'_***
