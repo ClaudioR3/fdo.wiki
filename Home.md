@@ -45,15 +45,17 @@ Well, try:
 ***_python Sagitta.py find_***
 
 to see if your configuration is all right.
-If you have no problems, search the files you want with:
-
-***python Sagita.py find -'field1' 'value1' -'field2' 'value2' .. ***
-
+If you have no problems, [here]() there is a massive guide page.
 otherwise, check your configuration info with:
 
 ***_python Sagitta.py getconfig_***
 
-and if there are some problems, update with 'config' operation as written above.
+and if there are some problems, update with 'config' operation as written above, for example:
+if you have inserted a wrong password, just digit
+
+***_python Sagitta.py config -passwd 'new password'_***
+
+more info and options in _python Sagitta.py help config_
 
 
 ###Help
