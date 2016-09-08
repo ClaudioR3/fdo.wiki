@@ -46,7 +46,7 @@ Try:
 
 to see if your configuration is all right.
 If you have no problems, click [here](https://github.com/ClaudioR3/Sagitta/wiki/Tutorial).
-otherwise, check your configuration info with:
+Otherwise, check your configuration info with:
 
 ***_python Sagitta.py getconfig_***
 
