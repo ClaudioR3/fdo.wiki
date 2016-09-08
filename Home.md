@@ -23,24 +23,44 @@ To use it, Sagitta needs:
 #Configuration
 
 First you start, you must configure the informations to access into database or you'll have problems.
-
-At first, Sagitta knows the informations to access into MedCordex database then just insert user-name and password, if you are a Medcordex client, in this way:
-
-open the terminal and digit
+Open the terminal and digit:
 
 ***_cd 'path of Sagitta'/Sagitta/src_***
 
-***_python Sagitta.py config -user 'your user-name' -passwd 'your password'_***
+***_python Sagitta.py config -user 'user-name' -passwd 'password'_***
 
-or if you aren't a MedCordex user, you have to configure host, database and table, so:
+At first, Sagitta knows the info to access into MedCordex database then just insert user-name and password.
+If you are not a MedCordex user, you have to configure host, database and table, so:
 
-***_python Sagitta.py config -host 'your host' -db 'your database name' -table 'table of database'_***
+***_python Sagitta.py config -host 'host' -db 'database name' -table 'table of database'_***
 
 
 #About early operations
+***How can I search and download a file from my database?***
+[Here]() a massive guide page.
 
-When you inserted the info on Sagitta, you'll want to use it searching your files, then try:
+###First use
+Well, try:
 
 ***_python Sagitta.py find_***
 
-now you should see table
+to see if your configuration is all right.
+If you have no problems, search the files you want with:
+
+***python Sagita.py find -'field1' 'value1' -'field2' 'value2' .. ***
+
+otherwise, check your configuration info with:
+
+***_python Sagitta.py getconfig_***
+
+and if there are some problems, update with 'config' operation as written above.
+
+
+###Help
+To know more informations about all operations, I recommend you:
+
+***_python Sagitta.py help_*** (list of all operations)
+
+and then 
+
+***_python Sagitta.py help 'operation'_*** (description of 'operation' and all possible example)
