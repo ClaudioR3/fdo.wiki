@@ -40,12 +40,12 @@ If you are not a MedCordex user, you have to configure host, database and table,
 [Here]() a massive guide page.
 
 ###First use
-Well, try:
+Try:
 
 ***_python Sagitta.py find_***
 
 to see if your configuration is all right.
-If you have no problems, [here]() there is a massive guide page.
+If you have no problems, click [here].
 otherwise, check your configuration info with:
 
 ***_python Sagitta.py getconfig_***
