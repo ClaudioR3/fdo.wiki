@@ -37,7 +37,7 @@ If you are not a MedCordex user, you have to configure host, database and table,
 
 #About early operations
 ***How can I search and download a file from my database?***
-[Here]() a massive guide page.
+[Here](https://github.com/ClaudioR3/Sagitta/wiki/Tutorial) a massive guide page.
 
 ###First use
 Try:
@@ -45,7 +45,7 @@ Try:
 ***_python Sagitta.py find_***
 
 to see if your configuration is all right.
-If you have no problems, click [here].
+If you have no problems, click [here](https://github.com/ClaudioR3/Sagitta/wiki/Tutorial).
 otherwise, check your configuration info with:
 
 ***_python Sagitta.py getconfig_***
