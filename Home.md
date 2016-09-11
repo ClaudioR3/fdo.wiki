@@ -1,5 +1,5 @@
 Welcome to my first project on GitHub, Sagitta.   
-Sagitta is my thesis project in [RomaTre](http://www.uniroma3.it/) University, built for [Enea Casaccia](http://www.enea.it/it/centro-ricerche-casaccia/) employers and working on Linux system.   
+Sagitta is my thesis project in [RomaTre](http://www.uniroma3.it/) University, built for [Enea Casaccia](http://www.enea.it/it/centro-ricerche-casaccia/) employers and working on Linux, Mac OS systems.   
 It has been developed to make faster and more effecient remote access to the climatic datasets. This wants create a different approach like [MedCordex](https://www.medcordex.eu) site.
 
 
