@@ -19,7 +19,8 @@ To use it, Sagitta needs:
 
 1. [python2.7](http://www.python.it/download/)
 2. mysql.connector for python, click [here](https://dev.mysql.com/downloads/connector/python/) to download
-3. netCDF4 for python, the guide in [this page](http://unidata.github.io/netcdf4-python/).
+3. netCDF4 for python, the guide in [this page](http://unidata.github.io/netcdf4-python/).  
+If you have any problems to install netCDF4 library, look [this](https://github.com/ClaudioR3/Sagitta/wiki/NetDF4-mini-guide) up.
 
 #Configuration
 
