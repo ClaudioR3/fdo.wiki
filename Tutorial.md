@@ -23,11 +23,11 @@ If I need the files with tas as variableName and 3hr as Frequency then I'll use 
    **_python Sagitta.py find -VariableName tas -Frequency 3hr_**
 I can use also the alias of fields, for example i can change 'VariableName' with 'v' or 'Frequency' with 'f'.
 All alias are into file 'alias.txt'. You can add other field or alias, to know how click at this [link]().
-then I'll see a table like this:
-[IMMAGE RESULT FIND OPERATION]
-The result say me how many files were found and how much are the size for all found datasets.
-In the left side it's reported the row for any datasets.
-One row for one dataset.
+then I'll see a table like this:    
+[IMMAGE RESULT FIND OPERATION]    
+The result say me how many files were found and how much are the size for all found datasets.   
+In the left side it's reported the row for any datasets.    
+One row for one dataset.    
 ### 3- Select the datasets you want
 If I need a specific dataset (for example MED... at row = 3), do:   
     **_python Sagitta.py selectrow 3_**    
@@ -35,5 +35,5 @@ I can insert more rows if I need select more datasets.
 ### 4- Finally download
 To download the files you want, just do:   
     **_python Sagitta.py download_**   
-This operation shows the status of download for all selected files.
+This operation shows the status of download for all selected files.    
 When the download have finished, the files are into download path. The default path is '/sagitta's path/Download/'.  
