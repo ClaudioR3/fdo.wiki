@@ -14,11 +14,16 @@ To access with your database, sagitta needs know user-id, password, host, databa
 then you must use the 'config' operation using the right fields you want set.
 For example, I want set user, db and table:   
    **_python Sagitta.py config -user mdcx000 -db medcordex -table MEDCORDEX_**     
-to have conferm of that try:   
+to have confirm of that try:   
    **_python Sagitta.py getconfig_**    
 to see all database access info.
 
-### 2- Find a file.nc, it's easy
+### 2- Find a file.nc, it's easy   
+First of find operation description, I want introduce you to 'describe' operation. Try:   
+   **_python Sagitta.py describe_**   
+to see all database fields, if you need or not remember any field value, for example the values of VariableName, then execute this:   
+**_python Sagitta.py describe VariableName_**   
+   
 If I need the files with tas as variableName and 3hr as Frequency then I'll use the 'find' operation in this way:   
    **_python Sagitta.py find -VariableName tas -Frequency 3hr_**
 I can use also the alias of fields, for example i can change 'VariableName' with 'v' or 'Frequency' with 'f'.
