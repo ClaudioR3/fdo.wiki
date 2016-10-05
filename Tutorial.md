@@ -19,9 +19,9 @@ to have confirm of that try:
 to see all database access info.
 
 ### 2- Find a file.nc, it's easy   
-First of find operation description, I want introduce you to 'describe' operation. Try:   
+First of find operation description, I want introduce you the 'describe' operation.If you try:   
    **_python Sagitta.py describe_**   
-to see all database fields, if you need or not remember any field value, for example the values of VariableName, then execute this:   
+you'll see all database fields, if you need or not remember any field value, for example the values of VariableName, then execute this:   
 **_python Sagitta.py describe VariableName_**   
    
 If I need the files with tas as variableName and 3hr as Frequency then I'll use the 'find' operation in this way:   
