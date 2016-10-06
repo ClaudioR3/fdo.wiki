@@ -15,6 +15,8 @@ For all problems you can report the new issue on this [page](https://github.com/
 
 #Installation
 
+[Here](https://codeload.github.com/ClaudioR3/Sagitta/zip/master), you can download Sagitta in Zip format.
+
 To use it, Sagitta needs:
 
 1. [python2.7](http://www.python.it/download/)
