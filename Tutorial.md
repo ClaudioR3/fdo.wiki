@@ -40,7 +40,7 @@ All alias are into file 'alias.txt'. You can add other field or alias, to know h
 then I'll see a table like this:    
 
 
-![](https://postimg.org/image/5v1jfnm9b/)
+[![find_operation.png](https://s20.postimg.org/cn52d3sy5/find_operation.png)](https://postimg.org/image/69fz9uo21/)
 
     
 The result say me how many files were found and how much are the size for all found datasets.   
