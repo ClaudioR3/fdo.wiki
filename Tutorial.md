@@ -36,7 +36,7 @@ If I need the files with tas as variableName and 3hr as Frequency then I'll use 
       python Sagitta.py find -VariableName tas -Frequency 3hr
 
 I can use also the alias of fields, for example i can change 'VariableName' with 'v' or 'Frequency' with 'f'.
-All alias are into file 'alias.txt'. You can add other field or alias, to know how click at this [link]().
+All alias are into file 'alias.txt'. You can add other field or alias, to know how click at this [link](https://postimg.org/image/5v1jfnm9b/).
 then I'll see a table like this:    
 [IMMAGE RESULT FIND OPERATION]    
 The result say me how many files were found and how much are the size for all found datasets.   
