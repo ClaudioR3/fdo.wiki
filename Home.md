@@ -35,6 +35,20 @@ If you have any problems to install netCDF4 library, look this up:
          pip install h5py
          pip install netCDF4
 
+###Windows
+To use it, Sagitta needs:
+
+1. [python2.7](http://www.python.it/download/)
+during the installation select: "Add Python 2.7 to PATH"
+
+2. mysql.connector, click [here](https://dev.mysql.com/downloads/connector/python/) to download
+3. netCDF4 for python, the guide in [this page](http://unidata.github.io/netcdf4-python/).
+If you have any problems to install netCDF4 library, look this up:
+
+         pip install cython
+         pip install numpy
+         pip install h5py
+         pip install netCDF4
 #Configuration
 
 First you start, you must configure the informations to access into database or you'll have problems.
