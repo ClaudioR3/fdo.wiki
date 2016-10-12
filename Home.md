@@ -1,6 +1,6 @@
 Welcome to my first project on GitHub, Sagitta.   
 Sagitta is my thesis project in [RomaTre](http://www.uniroma3.it/) University, built for [Enea Casaccia](http://www.enea.it/it/centro-ricerche-casaccia/) employers and working on Windows, Linux and Mac OS systems.   
-It has been developed to make faster and more effecient remote access to the climatic datasets. This wants create a different approach of [MedCordex](https://www.medcordex.eu) site.
+It has been developed to make faster and more effecient remote access to the climatic datasets. This wants create a different approach to [MedCordex](https://www.medcordex.eu) site.
 
 
 This page is for people just getting started on Sagitta. 
@@ -38,8 +38,10 @@ If you have any problems to install netCDF4 library, look this up:
 ###Windows
 To use it, Sagitta needs:
 
-1. [python2.7](http://www.python.it/download/)
-during the installation select: "Add Python 2.7 to PATH"
+1. [python2.7](http://www.python.it/download/) ([32 bit](http://www.python.org/ftp/python/2.7.12/python-2.7.12.msi), [64 bit](http://www.python.org/ftp/python/2.7.12/python-2.7.12.amd64.msi))
+, during the installation select: "Add Python 2.7 to PATH"
+
+[![installing_python.png](https://s20.postimg.org/pddw3xqa5/installing_python.png)](https://postimg.org/image/onv3rkpqh/)
 
 2. mysql.connector, click [here](https://dev.mysql.com/downloads/connector/python/) to download
 3. netCDF4 for python, the guide in [this page](http://unidata.github.io/netcdf4-python/).
