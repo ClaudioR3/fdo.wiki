@@ -19,14 +19,14 @@ For all problems you can report the new issue on this [page](https://github.com/
 ###Linux
 To use it, Sagitta needs:
 
-1. [python2.7](http://www.python.it/download/)
+- [python2.7](http://www.python.it/download/)
 Check that your python is 2.7
 
          python --version
 
-2. mysql.connector, click [here](https://dev.mysql.com/downloads/connector/python/) to download
+- mysql.connector, click [here](https://dev.mysql.com/downloads/connector/python/) to download
 
-3. netCDF4 for python, the guide in [this page](http://unidata.github.io/netcdf4-python/).
+- netCDF4 for python, the guide in [this page](http://unidata.github.io/netcdf4-python/).
 If you have any problems to install netCDF4 library, look this up:
 
          sudo apt-get install python-pip
@@ -38,19 +38,31 @@ If you have any problems to install netCDF4 library, look this up:
 ###Windows
 To use it, Sagitta needs:
 
-1. [python2.7](http://www.python.it/download/) ([32 bit](http://www.python.org/ftp/python/2.7.12/python-2.7.12.msi), [64 bit](http://www.python.org/ftp/python/2.7.12/python-2.7.12.amd64.msi))
+- [python2.7](http://www.python.it/download/) ([32 bit](http://www.python.org/ftp/python/2.7.12/python-2.7.12.msi), [64 bit](http://www.python.org/ftp/python/2.7.12/python-2.7.12.amd64.msi))
 , during the installation select: "Add Python 2.7 to PATH"
 
-[![installing_python.png](https://s20.postimg.org/pddw3xqa5/installing_python.png)](https://postimg.org/image/onv3rkpqh/)
+[![installing_python.png](https://s20.postimg.org/kvblbua8d/installing_python.png)](https://postimg.org/image/5mlny2gjt/)
 
-2. mysql.connector, click [here](https://dev.mysql.com/downloads/connector/python/) to download
-3. netCDF4 for python, the guide in [this page](http://unidata.github.io/netcdf4-python/).
+- mysql.connector, click [here](https://dev.mysql.com/downloads/connector/python/) to download
+- netCDF4 for python, the guide in [this page](http://unidata.github.io/netcdf4-python/).
 If you have any problems to install netCDF4 library, look this up:
 
          pip install cython
          pip install numpy
+
+     For 32 bit systems:
+
          pip install h5py
+
+     For 64 bit systems:
+download [h5py](http://www.lfd.uci.edu/~gohlke/pythonlibs/dp2ng7en/h5py-2.6.0-cp27-cp27m-win_amd64.whl) at 64 bit then:
+
+         pip install path/to/h5py-2.6.0-cp27-cp27m-win_amd64.whl
+
+- Finally:
+
          pip install netCDF4
+
 #Configuration
 
 First you start, you must configure the informations to access into database or you'll have problems.
