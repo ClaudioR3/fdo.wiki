@@ -61,6 +61,7 @@ download [h5py](http://www.lfd.uci.edu/~gohlke/pythonlibs/dp2ng7en/h5py-2.6.0-cp
 
 - Finally:
 
+         pip install scipy
          pip install netCDF4
 
 #Configuration
