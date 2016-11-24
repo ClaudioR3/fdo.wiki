@@ -1,39 +1,39 @@
-Sagitta's tutorial wants help you to know the basic operations to find and downlaoad the files you need.
+Fdo's tutorial wants help you to know the basic operations to find and downlaoad the files you need.
 
 #First look
 The basic operations are:  
-1- python Sagitta.py config [-field value]*  (field can be 'user', 'passwd', 'host', 'db', 'table' and 'path')   
-2- python Sagitta.py find [-field value]*    (field are all database fields)   
-3- python Sagitta.py selectrow [number-row]* (select the dataset you need)   
-4- python Sagitta.py download                (download the selected files)   
-5- python Sagitta.py open                    (open the file.nc into download path, default path is /sagitta's path/Download)     
+1- python fdo config [-field value]*  (field can be 'user', 'passwd', 'host', 'db', 'table' and 'path')   
+2- python fdo find [-field value]*    (field are all database fields)   
+3- python fdo selectrow [number-row]* (select the dataset you need)   
+4- python fdo download                (download the selected files)   
+5- python fdo open                    (open the file.nc into download path, default path is path/to/fdo/Download)     
   
 #Focus
 ### 1- Configuration info
-To access with your database, sagitta needs know user-id, password, host, database and table to work correctly,
+To access with your database, fdo needs know user-id, password, host, database and table to work correctly,
 then you must use the 'config' operation using the right fields you want set.
 For example, I want set user, db and table:   
 
-      python Sagitta.py config -user mdcx000 -db medcordex -table MEDCORDEX  
+      python fdo config -user mdcx000 -db medcordex -table MEDCORDEX  
 
 to have confirm of that try:   
 
-      python Sagitta.py getconfig  
+      python fdo getconfig  
 
 to see all database access info.
 
 ### 2- Find a file.nc, it's easy   
 First of find operation description, I want introduce you the 'describe' operation.If you try:   
    
-      python Sagitta.py describe
+      python fdo describe
    
 you'll see all database fields, if you need or not remember any field value, for example the values of VariableName, then execute this:   
 
-      python Sagitta.py describe VariableName   
+      python fdo describe VariableName   
    
 If I need the files with tas as variableName and 3hr as Frequency then I'll use the 'find' operation in this way:   
 
-      python Sagitta.py find -VariableName tas -Frequency 3hr
+      python fdo find -VariableName tas -Frequency 3hr
 
 I can use also the alias of fields, for example i can change 'VariableName' with 'v' or 'Frequency' with 'f'.
 All alias are into file 'alias.txt'. You can add other field or alias, to know how click at this [link]().
@@ -49,13 +49,13 @@ One row for one dataset.
 ### 3- Select the datasets you want
 If I need a specific dataset (for example MED... at row = 3), do:   
       
-      python Sagitta.py selectrow 3
+      python fdo selectrow 3
     
 I can insert more rows if I need select more datasets.   
 ### 4- Finally download
 To download the files you want, just do:   
      
-      python Sagitta.py download
+      python fdo download
    
 This operation shows the status of download for all selected files.    
-When the download have finished, the files are into download path. The default path is '/sagitta's path/Download/'.  
+When the download have finished, the files are into download path. The default path is '/path/to/fdo/Download/'.  
